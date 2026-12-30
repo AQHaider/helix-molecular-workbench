@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helix — AI workbench for molecular biology</title>
+  <meta name="description" content="Helix is an AI-assisted molecular biology workbench: sequence analysis, primer design, CRISPR guide ranking, protein inspection, restriction digest simulation and a sequence-grounded lab copilot.">
+  <meta name="theme-color" content="#07100D">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="app">
+    <aside id="sidebar" class="sidebar" aria-label="Primary navigation"></aside>
+    <div class="main-shell">
+      <header id="topbar" class="topbar"></header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <div style="padding:32px;color:#EDF6F1;font-family:Segoe UI,system-ui,sans-serif">Helix needs JavaScript to run its analysis tools. Enable JavaScript and reload this page.</div>
+  </noscript>
+  <script src="assets/engine.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
